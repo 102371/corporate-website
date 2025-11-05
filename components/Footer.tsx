@@ -10,9 +10,10 @@ export default function Footer() {
         <div className="grid md:grid-cols-4 gap-8">
           {/* Company Info */}
           <div>
-            <h3 className="text-white text-xl font-bold mb-4">Corporate</h3>
+            <h3 className="text-white text-xl font-bold mb-4">Corporate (Demo)</h3>
             <p className="text-gray-400 mb-4">
-              Leading provider of innovative business solutions and services.
+              This is a fictional company created for a school assignment demonstration.
+              This is NOT a real business.
             </p>
             <div className="flex space-x-4">
               <a
@@ -112,8 +113,20 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-          <p>&copy; {currentYear} Corporate. All rights reserved.</p>
+        <div className="border-t border-gray-800 mt-8 pt-8 text-center">
+          <div className="bg-red-900/30 border border-red-700 rounded-lg p-4 mb-4">
+            <p className="text-red-300 font-bold text-lg mb-2">
+              ⚠️ SCHOOL ASSIGNMENT DISCLAIMER
+            </p>
+            <p className="text-red-200 text-sm">
+              This website is created for educational purposes only as part of a school assignment.
+              This is NOT a real corporate website. All content, company information, and contact
+              details are fictional and for demonstration purposes.
+            </p>
+          </div>
+          <p className="text-gray-400">
+            &copy; {currentYear} School Assignment - Corporate Website Demo | All content is fictional
+          </p>
         </div>
       </div>
     </footer>

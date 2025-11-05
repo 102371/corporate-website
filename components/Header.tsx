@@ -19,7 +19,7 @@ export default function Header() {
       <nav className="container-custom">
         <div className="flex items-center justify-between h-16">
           <Link href="/" className="text-2xl font-bold text-primary-600">
-            Corporate
+            Corporate <span className="text-xs text-gray-500">(Demo)</span>
           </Link>
 
           {/* Desktop Navigation */}
